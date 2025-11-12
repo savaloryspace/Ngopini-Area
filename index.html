@@ -1,0 +1,287 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngopini Area</title>
+
+  <!-- Font elegan + modern -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffdf9;
+      color: #4b3621;
+      margin: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid #e0d4c2;
+      background-color: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header img { height: 70px; }
+    .insta-text {
+      color: #6B4F3A;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .hero { padding: 60px 20px 30px; }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      color: #3e2b1d;
+    }
+    .hero p { color: #6b5540; }
+
+    .order a {
+      background: #6B4F3A;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 24px;
+      transition: all 0.4s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+    .order a:hover { background: #8b6b52; }
+
+    .menu {
+      max-width: 650px;
+      margin: 40px auto;
+      background: #fffaf3;
+      border-radius: 10px;
+      padding: 20px;
+      animation: fadeIn 1s ease-in-out;
+    }
+    .menu h2 {
+      font-family: 'Playfair Display', serif;
+      color: #4b3621;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+    .menu-item { margin-bottom: 18px; text-align: left; }
+    .menu-item-title {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-family: 'Poppins', sans-serif;
+    }
+    .menu-item-desc {
+      font-size: 15px;
+      color: #7a6651;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .product-photo {
+      width: 90%;
+      max-width: 600px;
+      border-radius: 10px;
+      margin: 25px auto;
+      display: block;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      animation: fadeInUp 1.3s ease forwards;
+    }
+
+    /* Bagian Testimoni */
+    .testimoni {
+      position: relative;
+      max-width: 850px;
+      margin: 0 auto 60px;
+      background: #fffaf3;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+      padding-bottom: 40px;
+    }
+    .testimoni h2 {
+      margin-top: 30px;
+      color: #4b3621;
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      letter-spacing: 0.5px;
+    }
+
+    .slider-container {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+    .slider {
+      display: flex;
+      transition: transform 1s ease-in-out;
+      width: 100%;
+    }
+    .slide {
+      min-width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .slide img {
+      width: 85%;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      object-fit: cover;
+    }
+
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(107,79,58,0.7);
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 20px;
+      transition: background 0.3s;
+    }
+    .nav-btn:hover { background-color: rgba(107,79,58,0.9); }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      margin-top: 15px;
+      gap: 8px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: #c8b6a6;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .dot.active { background-color: #6B4F3A; transform: scale(1.2); }
+
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 60px;
+      padding: 20px;
+      color: #6b5540;
+      font-size: 14px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="LOGO NGOPINI AREA.png" alt="Ngopini Area Logo">
+    <a href="https://instagram.com/ngopini_area" target="_blank" class="insta-text">KLIK IG</a>
+  </header>
+
+  <section class="hero">
+    <h1>Selamat Datang di Ngopini Area</h1>
+    <p style="text-align: justify; text-justify: inter-word; line-height: 1.8; max-width: 900px; margin: 0 auto; padding: 0 20px; color: #6b5540;">
+  Kami hadir membawa kopi segar dalam botol — praktis, kekinian, dan pastinya nikmat!
+  Setiap botol diracik dengan cinta, menggunakan biji kopi pilihan dan bahan berkualitas, pas banget buat nemenin aktivitas di kampus.
+  Nggak perlu antre panjang, cukup ambil satu botol dan rasakan sensasi ngopi enak di mana aja, kapan aja.
+  Dari rasa klasik sampai varian kekinian kayak Cranberrycano, Aren Latte, dan Salted Caramel,
+  semua punya cita rasa khas yang bikin harimu lebih semangat.
+</p>
+  </section>
+
+  <section class="order">
+    <a href="https://wa.me/6285381023830">Pesan via WhatsApp</a>
+    </p>
+  </section>
+
+  <section class="menu">
+    <h2>Varian Minuman</h2>
+    <img src="fotoproduk.jpg" alt="Foto Produk Kopi Ngopini Area" class="product-photo">
+    <div class="menu-item">
+      <div class="menu-item-title"><span>☕ Aren Latte</span>Rp 9.000</span></div>
+      <div class="menu-item-desc">Paduan kopi susu creamy dan manis alami dari gula aren pilihan, menghadirkan rasa lokal yang Autentik tapi tetap kekinian. Setiap tegukan kayak pelukan lembut di pagi hari—bikin mood naik dan semangat on terus!</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-title"><span>🍒Cranberrycano</span>Rp 9.000</span></div>
+      <div class="menu-item-desc">Kopi nggak selalu harus pahit! Cranberrycano hadir dengan campuran espresso bold dan jus cranberry yang segar manis-asam. Tegukan pertama langsung nyegerin, tegukan kedua bikin nagih. Cocok banget buat kamu yang suka kopi tapi pengen ada twist buah yang fresh!</div>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-title"><span>🍯 Salted Caramel Latte</span>Rp 9.000</span></div>
+      <div class="menu-item-desc"> Rasakan sensasi creamy latte dengan lelehan karamel dan sedikit sentuhan asin yang pas banget. Perpaduan rasa manis-gurih yang elegan ini bakal manjain lidah kamu sampai tetes terakhir. Bukan cuma kopi, ini mood booster dalam botol!</div>
+    </div>
+  </section>
+
+  <section class="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <div class="slider-container">
+      <div class="slider" id="slider">
+        <div class="slide"><img src="testimoni1.jpg" alt="Testimoni 1"></div>
+        <div class="slide"><img src="testimoni2.jpg" alt="Testimoni 2"></div>
+        <div class="slide"><img src="testimoni3.jpg" alt="Testimoni 3"></div>
+        <div class="slide"><img src="testi4.jpg" alt="Testimoni 4"></div>
+        <div class="slide"><img src="testi5.jpg" alt="Testimoni 5"></div>
+        <div class="slide"><img src="testi6.jpg" alt="Testimoni 5"></div>
+      </div>
+    </div>
+    <button class="nav-btn prev" id="prevBtn">‹</button>
+    <button class="nav-btn next" id="nextBtn">›</button>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ngopini Area — Instagram: 
+      <a href="https://instagram.com/ngopini_area" target="_blank">@ngopini_area</a>
+    </p>
+  </footer>
+
+  <script>
+    const slider = document.getElementById('slider');
+    const slides = document.querySelectorAll('.slide');
+    const dotsContainer = document.getElementById('dots');
+    const totalSlides = slides.length;
+    let currentIndex = 0;
+
+    // buat dot navigasi
+    slides.forEach((_, i) => {
+      const dot = document.createElement('div');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsContainer.appendChild(dot);
+    });
+    const dots = document.querySelectorAll('.dot');
+
+    function showSlide(index) {
+      if (index >= totalSlides) currentIndex = 0;
+      else if (index < 0) currentIndex = totalSlides - 1;
+      else currentIndex = index;
+      slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+      dots.forEach(dot => dot.classList.remove('active'));
+      dots[currentIndex].classList.add('active');
+    }
+
+    function nextSlide() { showSlide(currentIndex + 1); }
+    function prevSlide() { showSlide(currentIndex - 1); }
+
+    document.getElementById('nextBtn').addEventListener('click', nextSlide);
+    document.getElementById('prevBtn').addEventListener('click', prevSlide);
+
+    function goToSlide(index) { showSlide(index); }
+
+    // otomatis ganti tiap 10 detik
+    setInterval(nextSlide, 10000);
+  </script>
+
+</body>
+</html>
